@@ -1,0 +1,52 @@
+name: generate coding habits
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  habits:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: generate coding habits card (dark)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.plugin.habits.svg
+          # Token with the repo scope, so private activity is counted too
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          base: ""
+          config_timezone: Asia/Seoul
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+          plugin_habits_facts: yes
+          plugin_habits_trim: yes
+          plugin_habits_days: 30
+          extras_css: |
+            svg { color: #D6D6E7 !important; }
+            h1, h2, h3 { color: #FF7AC6 !important; }
+            .chart-bars .bar { background-color: #C79BFF !important; }
+
+      - name: generate coding habits card (light)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.plugin.habits-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          base: ""
+          config_timezone: Asia/Seoul
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+          plugin_habits_facts: yes
+          plugin_habits_trim: yes
+          plugin_habits_days: 30
+          extras_css: |
+            svg { color: #3A3B4A !important; }
+            h1, h2, h3 { color: #E0559F !important; }
+            .chart-bars .bar { background-color: #A77BEA !important; }

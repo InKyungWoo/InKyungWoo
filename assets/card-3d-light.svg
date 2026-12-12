@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" role="img" aria-label="3D in the Browser">
+      <style>
+        .t{font:700 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1F2030}
+        .s{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#6B6B80}
+        .b{font:400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3A3B4A}
+        .m{font:600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+        .c{font:600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+      </style>
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6e95c3"/><stop offset="100%" stop-color="#9BF0E1"/></linearGradient>
+        <radialGradient id="glow" cx="0.85" cy="0.15" r="0.6"><stop offset="0%" stop-color="#9BF0E1" stop-opacity="0.32"/><stop offset="100%" stop-color="#9BF0E1" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect x="1" y="1" width="478" height="288" rx="20" fill="#FFFFFF"/>
+      <rect x="1" y="1" width="478" height="288" rx="20" fill="url(#glow)"/>
+      <rect x="1" y="1" width="478" height="288" rx="20" fill="none" stroke="url(#g)" stroke-opacity="0.85" stroke-width="1.5"/>
+      <g transform="translate(408,28)"><path d="M22 4 L40 13 L40 31 L22 40 L4 31 L4 13 Z" fill="none" stroke="#6e95c3" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M4 13 L22 22 L40 13 M22 22 L22 40" fill="none" stroke="#6e95c3" stroke-width="1.8" stroke-linejoin="round"/></g>
+      <text x="28" y="52" class="t">3D in the Browser</text>
+      <text x="28" y="76" class="s">Spin, paint, and shape 3D models</text>
+      <rect x="28" y="96" width="24" height="3" rx="1.5" fill="#6e95c3"/>
+      <text x="28" y="132" class="m" fill="#6e95c3">–</text><text x="44" y="132" class="b">A 3D model viewer with per-part painting</text><text x="28" y="156" class="m" fill="#6e95c3">–</text><text x="44" y="156" class="b">Fast picking on heavy meshes via BVH raycasting</text><text x="28" y="180" class="m" fill="#6e95c3">–</text><text x="44" y="180" class="b">In-browser CAD modeling powered by a WASM kernel</text>
+      <rect x="28" y="244" width="61" height="22" rx="11" fill="#8EC5FF" fill-opacity="0.18" stroke="#6e95c3" stroke-opacity="0.75"/><text x="58.5" y="259" text-anchor="middle" class="c" fill="#6e95c3">three.js</text><rect x="97" y="244" width="43" height="22" rx="11" fill="#8EC5FF" fill-opacity="0.18" stroke="#6e95c3" stroke-opacity="0.75"/><text x="118.5" y="259" text-anchor="middle" class="c" fill="#6e95c3">R3F</text><rect x="148" y="244" width="102" height="22" rx="11" fill="#8EC5FF" fill-opacity="0.18" stroke="#6e95c3" stroke-opacity="0.75"/><text x="199.0" y="259" text-anchor="middle" class="c" fill="#6e95c3">three-mesh-bvh</text><rect x="258" y="244" width="130" height="22" rx="11" fill="#8EC5FF" fill-opacity="0.18" stroke="#6e95c3" stroke-opacity="0.75"/><text x="323.0" y="259" text-anchor="middle" class="c" fill="#6e95c3">OpenCascade WASM</text>
+    </svg>
+    
