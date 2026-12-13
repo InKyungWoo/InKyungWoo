@@ -1,0 +1,35 @@
+name: generate coding habits
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  habits:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: generate coding habits cards
+        env:
+          # Token with the repo scope, so private activity is counted too
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          HABITS_DAYS: '60'
+          HABITS_TZ: Asia/Seoul
+        run: node scripts/habits.mjs
+
+      - name: commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/habits.svg assets/habits-light.svg
+          git diff --cached --quiet || git commit -m "chore: update coding habits"
+          git push

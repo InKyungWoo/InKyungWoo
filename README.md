@@ -97,8 +97,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/InKyungWoo/InKyungWoo/main/metrics.plugin.habits-light.svg" />
-    <img src="https://raw.githubusercontent.com/InKyungWoo/InKyungWoo/main/metrics.plugin.habits.svg" alt="Coding habits" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/habits-light.svg" />
+    <img src="assets/habits.svg" width="100%" alt="Coding habits" />
   </picture>
 </p>
 
